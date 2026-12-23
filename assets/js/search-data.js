@@ -58,6 +58,9 @@ ninja.data = [{
           section: "News",},{id: "news-tileir-s-cuda-tile-mlir-dialect-is-now-open-source",
           title: 'TileIR’s cuda-tile MLIR Dialect is now open source',
           description: "",
+          section: "News",},{id: "news-the-python-dsl-infrastructure-behind-cutedsl-is-now-upstream-as-mlir-s-official-dsl-mlir-python-dsl",
+          title: 'The Python DSL infrastructure behind CuTeDSL is now upstream as MLIR’s official DSL:...',
+          description: "",
           section: "News",},{
         id: 'social-cv',
         title: 'CV',
